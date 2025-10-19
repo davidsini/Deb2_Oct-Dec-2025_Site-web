@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francés A1 - Leçon 1</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Alpine.js for interactivity -->
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom styles using the French flag colors */
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: #f0f4f8; /* A very light grey/blue for background */
+        }
+        .fr-blue { color: #002496; }
+        .bg-fr-blue { background-color: #002496; }
+        .fr-red { color: #ED2839; }
+        .bg-fr-red { background-color: #ED2839; }
+        .fr-white { color: #FFFFFF; }
+        .bg-fr-white { background-color: #FFFFFF; }
+        
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        .activity-card {
+            background-color: #FFFFFF;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            border-left: 5px solid #002496;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-primary {
+            background-color: #002496;
+            color: #FFFFFF;
+        }
+        .btn-primary:hover {
+            background-color: #001a6e;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: #ED2839;
+            color: #FFFFFF;
+        }
+         .btn-secondary:hover {
+            background-color: #c41e2b;
+            transform: translateY(-2px);
+        }
+        
+        .carousel-container {
+            position: relative;
+            max-width: 600px;
+            margin: auto;
+        }
+        .carousel-slide {
+            display: block;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-fr-blue text-white p-6 shadow-md">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl font-bold">Bienvenue au cours de Français !</h1>
+            <p class="mt-2 text-lg">Niveau Débutant 2 (A1) - Samedi</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto p-4 md:p-8">
+
+        <!-- Icebreaker Activity -->
+        <section id="brise-glace" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">Activité Brise-Glace : Le Cercle des Présentations</h2>
+            <div class="space-y-4 text-lg">
+                <p><strong class="fr-red">Objectif :</strong> Se présenter et mémoriser le nom de ses camarades.</p>
+                <p><strong class="fr-red">Instructions :</strong></p>
+                <ol class="list-decimal list-inside space-y-2">
+                    <li>Tous les étudiants forment un grand cercle.</li>
+                    <li>Je commence : <em class="font-semibold">"Bonjour, je m'appelle [Mon Nom], j'aime le chocolat."</em></li>
+                    <li>L'étudiant(e) à ma droite continue. Il/Elle doit me présenter et ensuite se présenter : <em class="font-semibold">"Elle s'appelle [Mon Nom], elle aime le chocolat. Moi, je m'appelle [Son Nom] et j'aime les voyages."</em></li>
+                    <li>Le prochain étudiant présente l'étudiant précédent, et ensuite se présente.</li>
+                    <li>On continue jusqu'à ce que tout le monde se soit présenté. Le dernier étudiant doit essayer de présenter tout le groupe ! C'est un défi de mémoire !</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Image Activity 1 -->
+        <section id="activite-1" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">Qu'est-ce qu'on mange ?</h2>
+            <p class="text-lg mb-6">Observez bien l'image et le vocabulaire.</p>
+            <img src="./images/livre/page-045.png" alt="Page 45 du livre" class="w-full max-w-2xl mx-auto rounded-lg shadow-lg mb-6">
+            
+            <div class="my-6">
+                <h3 class="text-2xl fr-red mb-3">Vocabulaire Clé</h3>
+                <ul class="grid grid-cols-2 md:grid-cols-4 gap-4 text-lg">
+                    <li class="bg-gray-100 p-3 rounded-md"><strong>Un serveur :</strong> Mesero</li>
+                    <li class="bg-gray-100 p-3 rounded-md"><strong>Un client :</strong> Cliente</li>
+                    <li class="bg-gray-100 p-3 rounded-md"><strong>Une table :</strong> Una mesa</li>
+                    <li class="bg-gray-100 p-3 rounded-md"><strong>Bio (biologique) :</strong> Orgánico</li>
+                    <li class="bg-gray-100 p-3 rounded-md"><strong>Manger :</strong> Comer</li>
+                    <li class="bg-gray-100 p-3 rounded-md"><strong>Commander :</strong> Ordenar</li>
+                </ul>
+            </div>
+
+            <div class="mt-8 bg-blue-50 p-6 rounded-lg border-l-4 border-fr-red">
+                 <h3 class="text-2xl fr-blue mb-3">Activité Dynamique : Le Détective d'Images</h3>
+                 <p class="text-lg mb-4">Formez des petits groupes. Chaque groupe reçoit un mot du vocabulaire. Vous devez écrire une phrase simple qui décrit ce que la personne ou l'objet fait dans l'image, <strong>sans utiliser le mot secret</strong>. Ensuite, un représentant de chaque groupe lit sa phrase et les autres équipes doivent deviner le mot !</p>
+                 <p class="text-md italic"><strong>Exemple :</strong> Si votre mot est "le client", vous pouvez écrire : "Il est assis à la table et il regarde le plat."</p>
+            </div>
+        </section>
+
+        <!-- Reading Comprehension -->
+        <section id="comprehension-ecrite" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">Compréhension Écrite : Mon Panier</h2>
+            <p class="text-lg mb-6">Lisez le document suivant, puis répondez aux questions dans notre Google Doc collectif.</p>
+            <img src="./images/livre/page-046.png" alt="Page 46 du livre" class="w-full max-w-2xl mx-auto rounded-lg shadow-lg mb-8">
+
+            <div class="text-center">
+                <a href="https://docs.google.com/document/d/1q-I4ylxtMmAgEL8RHP90Ki2s70t03FEqwbXL9mn6LMU/edit?usp=sharing" target="_blank" class="btn btn-primary text-xl">
+                    Ouvrir le Google Doc pour les réponses
+                </a>
+            </div>
+
+            <div class="mt-8 bg-red-50 p-6 rounded-lg border-l-4 border-fr-blue">
+                 <h3 class="text-2xl fr-red mb-3">Activité Dynamique : Le Débat du Panier</h3>
+                 <p class="text-lg mb-2">On va diviser la classe en deux équipes : <strong>« Équipe Formule 1 »</strong> et <strong>« Équipe Formule 2 »</strong>.</p>
+                 <p class="text-lg">Chaque équipe doit préparer des arguments pour convaincre l'autre que son panier est le meilleur. Utilisez des phrases simples !</p>
+                 <p class="text-md italic"><strong>Exemples de phrases :</strong> "Mon panier est meilleur parce que...", "Dans mon panier, il y a des...", "C'est moins cher."</p>
+            </div>
+        </section>
+        
+        <!-- Vocabulary Carousel -->
+        <section id="vocabulaire-panier" class="activity-card" x-data="{ currentSlide: 1, totalSlides: 5 }">
+            <h2 class="text-3xl fr-blue mb-6 text-center">Vocabulaire : Le Panier</h2>
+            <div class="carousel-container bg-gray-100 p-4 rounded-lg">
+                <!-- Slides -->
+                <div x-show="currentSlide === 1" class="carousel-slide text-center">
+                    <img src="https://m.media-amazon.com/images/I/61xi804ZZ-L.jpg" alt="Un panier" class="mx-auto rounded-md">
+                    <p class="mt-4 text-2xl font-semibold">Un panier</p>
+                </div>
+                <div x-show="currentSlide === 2" class="carousel-slide text-center">
+                    <img src="https://png.pngtree.com/png-clipart/20241109/original/pngtree-beautiful-various-fruits-item-and-healthy-clipart-png-image_16788969.png" alt="Des fruits" class="mx-auto rounded-md">
+                    <p class="mt-4 text-2xl font-semibold">Des fruits</p>
+                </div>
+                <div x-show="currentSlide === 3" class="carousel-slide text-center">
+                    <img src="https://publish.purewow.net/wp-content/uploads/sites/2/2022/06/types-of-legumes-cat.jpg" alt="Des légumes" class="mx-auto rounded-md">
+                    <p class="mt-4 text-2xl font-semibold">Des légumes</p>
+                </div>
+                <div x-show="currentSlide === 4" class="carousel-slide text-center">
+                    <img src="https://img.passeportsante.net/1200x675/2021-05-03/i102110-oeuf-nu.webp" alt="Des œufs" class="mx-auto rounded-md">
+                    <p class="mt-4 text-2xl font-semibold">Des œufs</p>
+                </div>
+                 <div x-show="currentSlide === 5" class="carousel-slide text-center">
+                    <img src="https://www.accentfrancais.com/fr/media/424/fromages-francais_1200x800.png" alt="Du fromage" class="mx-auto rounded-md">
+                    <p class="mt-4 text-2xl font-semibold">Du fromage</p>
+                </div>
+
+                <!-- Controls -->
+                <div class="flex justify-between items-center mt-4">
+                    <button @click="currentSlide = (currentSlide === 1) ? totalSlides : currentSlide - 1" class="btn btn-secondary">Précédent</button>
+                    <span x-text="currentSlide + ' / ' + totalSlides" class="font-semibold"></span>
+                    <button @click="currentSlide = (currentSlide === totalSlides) ? 1 : currentSlide + 1" class="btn btn-secondary">Suivant</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Grammar: Acheter -->
+        <section id="grammaire-acheter" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">Grammaire : Le verbe "Acheter"</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-lg text-left border border-gray-300 rounded-lg">
+                    <thead class="bg-fr-blue text-white">
+                        <tr>
+                            <th class="p-3">Pronom</th>
+                            <th class="p-3">Verbe</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b"><td class="p-3 font-semibold">J'</td><td class="p-3">achète</td></tr>
+                        <tr class="border-b bg-gray-50"><td class="p-3 font-semibold">Tu</td><td class="p-3">achètes</td></tr>
+                        <tr class="border-b"><td class="p-3 font-semibold">Il / Elle / On</td><td class="p-3">achète</td></tr>
+                        <tr class="border-b bg-gray-50"><td class="p-3 font-semibold">Nous</td><td class="p-3">achetons</td></tr>
+                        <tr class="border-b"><td class="p-3 font-semibold">Vous</td><td class="p-3">achetez</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3 font-semibold">Ils / Elles</td><td class="p-3">achètent</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-8 bg-blue-50 p-6 rounded-lg border-l-4 border-fr-red">
+                <h3 class="text-2xl fr-blue mb-3">Activité : Production Orale et Écrite</h3>
+                <p class="text-lg mb-4"><strong>Instructions en français :</strong></p>
+                <ol class="list-decimal list-inside space-y-2 text-lg text-gray-700 bg-white p-4 rounded-md">
+                    <li>Allez sur le Google Doc et faites l'exercice 7 (page 46). Vous devez écrire un petit dialogue.</li>
+                    <li>Avec votre téléphone, enregistrez un audio de vous en train de lire votre dialogue.</li>
+                    <li>Partagez l'audio avec la classe. N'ayez pas peur de faire des erreurs, c'est pour pratiquer !</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Listening Comprehension & Oral Production -->
+        <section id="comprehension-orale" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">À l'épicerie bio</h2>
+            <img src="./images/livre/page-047.png" alt="Page 47 du livre" class="w-full max-w-2xl mx-auto rounded-lg shadow-lg mb-6">
+            
+            <div class="text-center my-8">
+                 <h3 class="text-2xl fr-red mb-3">Écoute</h3>
+                 <audio controls class="w-full max-w-md mx-auto">
+                     <source src="./audio/livre/45_Edito_A1_Livre.mp3" type="audio/mpeg">
+                     Your browser does not support the audio element.
+                 </audio>
+            </div>
+             
+            <div x-data="{ open: false }" class="my-6">
+                <button @click="open = !open" class="w-full bg-gray-200 text-left p-4 rounded-md font-semibold text-lg hover:bg-gray-300 transition flex justify-between items-center">
+                    <span>Voir la transcription</span>
+                    <span x-text="open ? '−' : '+'" class="text-2xl"></span>
+                </button>
+                <div x-show="open" x-transition class="p-4 bg-gray-50 border rounded-b-md">
+                    <p class="italic text-center">La transcription du document sera disponible ici.</p>
+                    <!-- Aquí podrías insertar la imagen de la transcripción si la tuvieras -->
+                    <img src="./images/livre/page-174.png" alt="Transcription de l'audio">
+                </div>
+            </div>
+
+            <hr class="my-8">
+
+            <h3 class="text-3xl fr-blue mb-6 text-center">Production Orale : Faire les courses</h3>
+            <div x-data="{ currentSlide: 1, totalSlides: 4 }">
+                 <div class="carousel-container bg-gray-100 p-4 rounded-lg">
+                    <!-- Slides -->
+                    <div x-show="currentSlide === 1" class="carousel-slide text-center p-6">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSkeAoeOB7Qx4xCyNhNBnW8ZRDYYM2hz227g&s" alt="Le client" class="mx-auto rounded-md mb-4">
+                        <p class="text-2xl font-semibold">Le/La client(e) :</p>
+                        <p class="text-xl mt-2">"Je voudrais une bouteille d'huile, s'il vous plaît."</p>
+                    </div>
+                    <div x-show="currentSlide === 2" class="carousel-slide text-center p-6">
+                        <img src="https://news.pme.cd/wp-content/uploads/2024/02/upsell-cross-sell-no-empreendedorismo-de-alimentos.jpg" alt="Le commerçant" class="mx-auto rounded-md mb-4">
+                        <p class="text-2xl font-semibold">Le/La commerçant(e) :</p>
+                        <p class="text-xl mt-2">"Ce sera tout ?"</p>
+                        <p class="text-xl mt-2">"Vous payez comment ? Par carte ou en espèces ?"</p>
+                    </div>
+                    <div x-show="currentSlide === 3" class="carousel-slide text-center p-6">
+                        <img src="https://impulsapopular.com/wp-content/uploads/2018/12/4298-Fijar-el-precio-de-la-oferta-Por-do%CC%81nde-comenzar-.jpg" alt="Dire le prix" class="mx-auto rounded-md mb-4">
+                        <p class="text-2xl font-semibold">Demander/Dire le prix :</p>
+                        <p class="text-xl mt-2">"Combien ça coûte ?"</p>
+                        <p class="text-xl mt-2">"Ça coûte 5 euros."</p>
+                    </div>
+                    <div x-show="currentSlide === 4" class="carousel-slide text-center p-6">
+                        <img src="https://www.thoughtco.com/thmb/CGOioWTls0D7UrrenE9jQJe7suc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-691573679-5a0f8c9e482c52003753e07f.jpg" alt="Payer" class="mx-auto rounded-md mb-4">
+                        <p class="text-2xl font-semibold">Payer :</p>
+                        <div class="overflow-x-auto mt-2">
+                             <table class="w-full max-w-sm mx-auto text-lg text-left border">
+                                <thead class="bg-fr-red text-white"><tr><th class="p-2">Pronom</th><th class="p-2">Verbe</th></tr></thead>
+                                <tbody>
+                                    <tr class="border-b"><td class="p-2 font-semibold">Je</td><td class="p-2">paie / paye</td></tr>
+                                    <tr class="border-b bg-gray-50"><td class="p-2 font-semibold">Tu</td><td class="p-2">paies / payes</td></tr>
+                                    <tr class="border-b"><td class="p-2 font-semibold">Il/Elle/On</td><td class="p-2">paie / paye</td></tr>
+                                    <tr class="border-b bg-gray-50"><td class="p-2 font-semibold">Nous</td><td class="p-2">payons</td></tr>
+                                    <tr class="border-b"><td class="p-2 font-semibold">Vous</td><td class="p-2">payez</td></tr>
+                                    <tr class="bg-gray-50"><td class="p-2 font-semibold">Ils/Elles</td><td class="p-2">paient / payent</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="flex justify-between items-center mt-4">
+                        <button @click="currentSlide = (currentSlide === 1) ? totalSlides : currentSlide - 1" class="btn btn-primary">Précédent</button>
+                        <span x-text="currentSlide + ' / ' + totalSlides" class="font-semibold"></span>
+                        <button @click="currentSlide = (currentSlide === totalSlides) ? 1 : currentSlide + 1" class="btn btn-primary">Suivant</button>
+                    </div>
+                 </div>
+
+                 <!-- Interactive exercise for 'payer' -->
+                 <div x-data="{ question1: null, feedback1: '' }" class="mt-8 bg-red-50 p-6 rounded-lg border-l-4 border-fr-blue">
+                     <h3 class="text-2xl fr-red mb-4">Pratiquez le verbe "payer" !</h3>
+                     <p class="text-lg mb-4">Complétez la phrase : <br> <strong class="text-xl">Nous ___________ les fruits en espèces.</strong></p>
+                     <div class="flex flex-wrap gap-4">
+                        <button @click="question1 = 'wrong'; feedback1 = 'Oops, essaie encore !'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paient</button>
+                        <button @click="question1 = 'correct'; feedback1 = 'Excellent ! C\'est correct.'" class="btn bg-white border border-gray-300 hover:bg-gray-100">payons</button>
+                        <button @click="question1 = 'wrong'; feedback1 = 'Presque ! C\'est la forme pour "je".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paie</button>
+                     </div>
+                     <p x-show="question1" x-text="feedback1" :class="{ 'text-green-600': question1 === 'correct', 'text-red-600': question1 === 'wrong' }" class="mt-4 font-bold text-lg"></p>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Final Vocabulary List -->
+        <section id="vocabulaire-final" class="activity-card border-l-4 border-fr-red">
+            <h2 class="text-3xl fr-blue mb-4">Vocabulaire Essentiel de la Leçon</h2>
+            <p class="text-lg mb-4">¡Aquí tienes el vocabulario más importante para que lo estudies en Quizizz! Esta será tu tarea.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Faire les courses</strong> - Hacer las compras</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Un panier</strong> - Una canasta</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Des fruits / Des légumes</strong> - Frutas / Verduras</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Acheter</strong> - Comprar</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Payer</strong> - Pagar</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>En espèces</strong> - En efectivo</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Par carte</strong> - Con tarjeta</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Combien ça coûte ?</strong> - ¿Cuánto cuesta?</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>S'il vous plaît</strong> - Por favor</div>
+                <div class="bg-blue-50 p-4 rounded-md"><strong>Je voudrais...</strong> - Quisiera...</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white p-4 mt-8">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 - Tu Profe de Francés</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Alpine.js handles interactivity directly in the HTML (x-data, @click, x-show, etc.)
+        // No additional JavaScript is needed for the carousels and toggles to work.
+    </script>
+</body>
+</html>
