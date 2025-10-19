@@ -96,16 +96,16 @@
 
         <!-- Icebreaker Activity -->
         <section id="brise-glace" class="activity-card">
-            <h2 class="text-3xl fr-blue mb-4">Activité Brise-Glace : Le Cercle des Présentations</h2>
+            <h2 class="text-3xl fr-blue mb-4">Activité Brise-Glace : Trois vérités, un mensonge</h2>
             <div class="space-y-4 text-lg">
-                <p><strong class="fr-red">Objectif :</strong> Se présenter et mémoriser le nom de ses camarades.</p>
+                <p><strong class="fr-red">Objectif :</strong> Se présenter de manière créative et apprendre à se connaître.</p>
                 <p><strong class="fr-red">Instructions :</strong></p>
                 <ol class="list-decimal list-inside space-y-2">
-                    <li>Tous les étudiants forment un grand cercle.</li>
-                    <li>Je commence : <em class="font-semibold">"Bonjour, je m'appelle [Mon Nom], j'aime le chocolat."</em></li>
-                    <li>L'étudiant(e) à ma droite continue. Il/Elle doit me présenter et ensuite se présenter : <em class="font-semibold">"Elle s'appelle [Mon Nom], elle aime le chocolat. Moi, je m'appelle [Son Nom] et j'aime les voyages."</em></li>
-                    <li>Le prochain étudiant présente l'étudiant précédent, et ensuite se présente.</li>
-                    <li>On continue jusqu'à ce que tout le monde se soit présenté. Le dernier étudiant doit essayer de présenter tout le groupe ! C'est un défi de mémoire !</li>
+                    <li>Chaque étudiant pense à quatre affirmations sur lui-même. Trois doivent être vraies, et une doit être un mensonge.</li>
+                    <li>Par exemple : <em class="font-semibold">"Je m'appelle [Nom]. J'ai deux chats. J'ai visité le Japon. Je n'aime pas la pizza."</em></li>
+                    <li>Chacun son tour, vous présentez vos quatre affirmations à la classe.</li>
+                    <li>Le reste du groupe doit deviner quelle est l'affirmation mensongère ("le mensonge").</li>
+                    <li>Après que tout le monde ait voté, l'étudiant révèle la vérité. C'est une excellente façon de découvrir des choses surprenantes sur vos camarades !</li>
                 </ol>
             </div>
         </section>
@@ -160,24 +160,24 @@
             <h2 class="text-3xl fr-blue mb-6 text-center">Vocabulaire : Le Panier</h2>
             <div class="carousel-container bg-gray-100 p-4 rounded-lg">
                 <!-- Slides -->
-                <div x-show="currentSlide === 1" class="carousel-slide text-center">
-                    <img src="https://m.media-amazon.com/images/I/61xi804ZZ-L.jpg" alt="Un panier" class="mx-auto rounded-md">
+                <div x-show="currentSlide === 1" class="carousel-slide text-center" style="display: block;">
+                    <img src="https://m.media-amazon.com/images/I/61xi804ZZ-L.jpg" alt="Un panier" class="mx-auto rounded-md h-64 object-contain">
                     <p class="mt-4 text-2xl font-semibold">Un panier</p>
                 </div>
                 <div x-show="currentSlide === 2" class="carousel-slide text-center">
-                    <img src="https://png.pngtree.com/png-clipart/20241109/original/pngtree-beautiful-various-fruits-item-and-healthy-clipart-png-image_16788969.png" alt="Des fruits" class="mx-auto rounded-md">
+                    <img src="https://png.pngtree.com/png-clipart/20241109/original/pngtree-beautiful-various-fruits-item-and-healthy-clipart-png-image_16788969.png" alt="Des fruits" class="mx-auto rounded-md h-64 object-contain">
                     <p class="mt-4 text-2xl font-semibold">Des fruits</p>
                 </div>
                 <div x-show="currentSlide === 3" class="carousel-slide text-center">
-                    <img src="https://publish.purewow.net/wp-content/uploads/sites/2/2022/06/types-of-legumes-cat.jpg" alt="Des légumes" class="mx-auto rounded-md">
+                    <img src="https://publish.purewow.net/wp-content/uploads/sites/2/2022/06/types-of-legumes-cat.jpg" alt="Des légumes" class="mx-auto rounded-md h-64 object-contain">
                     <p class="mt-4 text-2xl font-semibold">Des légumes</p>
                 </div>
                 <div x-show="currentSlide === 4" class="carousel-slide text-center">
-                    <img src="https://img.passeportsante.net/1200x675/2021-05-03/i102110-oeuf-nu.webp" alt="Des œufs" class="mx-auto rounded-md">
+                    <img src="https://img.passeportsante.net/1200x675/2021-05-03/i102110-oeuf-nu.webp" alt="Des œufs" class="mx-auto rounded-md h-64 object-contain">
                     <p class="mt-4 text-2xl font-semibold">Des œufs</p>
                 </div>
                  <div x-show="currentSlide === 5" class="carousel-slide text-center">
-                    <img src="https://www.accentfrancais.com/fr/media/424/fromages-francais_1200x800.png" alt="Du fromage" class="mx-auto rounded-md">
+                    <img src="https://www.accentfrancais.com/fr/media/424/fromages-francais_1200x800.png" alt="Du fromage" class="mx-auto rounded-md h-64 object-contain">
                     <p class="mt-4 text-2xl font-semibold">Du fromage</p>
                 </div>
 
@@ -243,8 +243,7 @@
                     <span x-text="open ? '−' : '+'" class="text-2xl"></span>
                 </button>
                 <div x-show="open" x-transition class="p-4 bg-gray-50 border rounded-b-md">
-                    <p class="italic text-center">La transcription du document sera disponible ici.</p>
-                    <!-- Aquí podrías insertar la imagen de la transcripción si la tuvieras -->
+                    <!-- <p class="italic text-center">La transcription du document sera disponible ici.</p> -->
                     <img src="./images/livre/page-174.png" alt="Transcription de l'audio">
                 </div>
             </div>
@@ -255,25 +254,25 @@
             <div x-data="{ currentSlide: 1, totalSlides: 4 }">
                  <div class="carousel-container bg-gray-100 p-4 rounded-lg">
                     <!-- Slides -->
-                    <div x-show="currentSlide === 1" class="carousel-slide text-center p-6">
-                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSkeAoeOB7Qx4xCyNhNBnW8ZRDYYM2hz227g&s" alt="Le client" class="mx-auto rounded-md mb-4">
+                    <div x-show="currentSlide === 1" class="carousel-slide text-center p-6" style="display: block;">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSkeAoeOB7Qx4xCyNhNBnW8ZRDYYM2hz227g&s" alt="Le client" class="mx-auto rounded-md mb-4 h-48 object-contain">
                         <p class="text-2xl font-semibold">Le/La client(e) :</p>
                         <p class="text-xl mt-2">"Je voudrais une bouteille d'huile, s'il vous plaît."</p>
                     </div>
                     <div x-show="currentSlide === 2" class="carousel-slide text-center p-6">
-                        <img src="https://news.pme.cd/wp-content/uploads/2024/02/upsell-cross-sell-no-empreendedorismo-de-alimentos.jpg" alt="Le commerçant" class="mx-auto rounded-md mb-4">
+                        <img src="https://news.pme.cd/wp-content/uploads/2024/02/upsell-cross-sell-no-empreendedorismo-de-alimentos.jpg" alt="Le commerçant" class="mx-auto rounded-md mb-4 h-48 object-contain">
                         <p class="text-2xl font-semibold">Le/La commerçant(e) :</p>
                         <p class="text-xl mt-2">"Ce sera tout ?"</p>
                         <p class="text-xl mt-2">"Vous payez comment ? Par carte ou en espèces ?"</p>
                     </div>
                     <div x-show="currentSlide === 3" class="carousel-slide text-center p-6">
-                        <img src="https://impulsapopular.com/wp-content/uploads/2018/12/4298-Fijar-el-precio-de-la-oferta-Por-do%CC%81nde-comenzar-.jpg" alt="Dire le prix" class="mx-auto rounded-md mb-4">
+                        <img src="https://impulsapopular.com/wp-content/uploads/2018/12/4298-Fijar-el-precio-de-la-oferta-Por-do%CC%81nde-comenzar-.jpg" alt="Dire le prix" class="mx-auto rounded-md mb-4 h-48 object-contain">
                         <p class="text-2xl font-semibold">Demander/Dire le prix :</p>
                         <p class="text-xl mt-2">"Combien ça coûte ?"</p>
                         <p class="text-xl mt-2">"Ça coûte 5 euros."</p>
                     </div>
                     <div x-show="currentSlide === 4" class="carousel-slide text-center p-6">
-                        <img src="https://www.thoughtco.com/thmb/CGOioWTls0D7UrrenE9jQJe7suc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-691573679-5a0f8c9e482c52003753e07f.jpg" alt="Payer" class="mx-auto rounded-md mb-4">
+                        <img src="https://www.thoughtco.com/thmb/CGOioWTls0D7UrrenE9jQJe7suc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-691573679-5a0f8c9e482c52003753e07f.jpg" alt="Payer" class="mx-auto rounded-md mb-4 h-48 object-contain">
                         <p class="text-2xl font-semibold">Payer :</p>
                         <div class="overflow-x-auto mt-2">
                              <table class="w-full max-w-sm mx-auto text-lg text-left border">
@@ -299,18 +298,136 @@
                  </div>
 
                  <!-- Interactive exercise for 'payer' -->
-                 <div x-data="{ question1: null, feedback1: '' }" class="mt-8 bg-red-50 p-6 rounded-lg border-l-4 border-fr-blue">
-                     <h3 class="text-2xl fr-red mb-4">Pratiquez le verbe "payer" !</h3>
-                     <p class="text-lg mb-4">Complétez la phrase : <br> <strong class="text-xl">Nous ___________ les fruits en espèces.</strong></p>
-                     <div class="flex flex-wrap gap-4">
-                        <button @click="question1 = 'wrong'; feedback1 = 'Oops, essaie encore !'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paient</button>
-                        <button @click="question1 = 'correct'; feedback1 = 'Excellent ! C\'est correct.'" class="btn bg-white border border-gray-300 hover:bg-gray-100">payons</button>
-                        <button @click="question1 = 'wrong'; feedback1 = 'Presque ! C\'est la forme pour "je".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paie</button>
-                     </div>
-                     <p x-show="question1" x-text="feedback1" :class="{ 'text-green-600': question1 === 'correct', 'text-red-600': question1 === 'wrong' }" class="mt-4 font-bold text-lg"></p>
+                 <div x-data="{ q1: null, f1: '', q2: null, f2: '', q3: null, f3: '' }" class="mt-8 bg-red-50 p-6 rounded-lg border-l-4 border-fr-blue space-y-8">
+                    <h3 class="text-2xl fr-red mb-4">Pratiquez le verbe "payer" !</h3>
+                     
+                    <!-- Question 1 -->
+                    <div>
+                         <p class="text-lg mb-4">1. Complétez la phrase : <br> <strong class="text-xl">Nous ___________ les fruits en espèces.</strong></p>
+                         <div class="flex flex-wrap gap-4">
+                            <button @click="q1 = 'wrong'; f1 = 'Oops, essaie encore !'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paient</button>
+                            <button @click="q1 = 'correct'; f1 = 'Excellent ! C\'est correct.'" class="btn bg-white border border-gray-300 hover:bg-gray-100">payons</button>
+                            <button @click="q1 = 'wrong'; f1 = 'Presque ! C\'est la forme pour "je".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paie</button>
+                         </div>
+                         <p x-show="q1" x-text="f1" :class="{ 'text-green-600': q1 === 'correct', 'text-red-600': q1 === 'wrong' }" class="mt-4 font-bold text-lg"></p>
+                    </div>
+
+                    <!-- Question 2 -->
+                     <div>
+                         <p class="text-lg mb-4">2. Complétez la phrase : <br> <strong class="text-xl">Tu ___________ avec ta carte de crédit ?</strong></p>
+                         <div class="flex flex-wrap gap-4">
+                            <button @click="q2 = 'correct'; f2 = 'Très bien !'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paies</button>
+                            <button @click="q2 = 'wrong'; f2 = 'Attention, c\'est la forme pour "il/elle".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paie</button>
+                            <button @click="q2 = 'wrong'; f2 = 'Non, ça c\'est pour "nous".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">payons</button>
+                         </div>
+                         <p x-show="q2" x-text="f2" :class="{ 'text-green-600': q2 === 'correct', 'text-red-600': q2 === 'wrong' }" class="mt-4 font-bold text-lg"></p>
+                    </div>
+
+                     <!-- Question 3 -->
+                     <div>
+                         <p class="text-lg mb-4">3. Complétez la phrase : <br> <strong class="text-xl">Elles ___________ l'addition au restaurant.</strong></p>
+                         <div class="flex flex-wrap gap-4">
+                            <button @click="q3 = 'wrong'; f3 = 'C\'est la forme pour "vous".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">payez</button>
+                            <button @click="q3 = 'wrong'; f3 = 'Presque ! Ça c\'est pour "tu".'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paies</button>
+                            <button @click="q3 = 'correct'; f3 = 'Parfait !'" class="btn bg-white border border-gray-300 hover:bg-gray-100">paient</button>
+                         </div>
+                         <p x-show="q3" x-text="f3" :class="{ 'text-green-600': q3 === 'correct', 'text-red-600': q3 === 'wrong' }" class="mt-4 font-bold text-lg"></p>
+                    </div>
+
                  </div>
             </div>
         </section>
+
+        <!-- START: NEW GRAMMAR SECTION -->
+        <section id="grammaire-pluriel" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">Grammaire : Le singulier et le pluriel des noms</h2>
+            
+            <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-fr-blue">
+                <h3 class="text-2xl fr-blue mb-3">Fonctionnement</h3>
+                <p class="text-lg mb-4">En général, on ajoute un <strong>"s"</strong> quand un nom est au pluriel.</p>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-lg text-left bg-white rounded-lg">
+                        <thead class="bg-gray-200">
+                            <tr>
+                                <th class="p-3"></th>
+                                <th class="p-3">Singulier</th>
+                                <th class="p-3">Pluriel</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="p-3 font-semibold">Masculin</td><td class="p-3">un panier</td><td class="p-3">des panier<strong>s</strong></td></tr>
+                            <tr><td class="p-3 font-semibold">Féminin</td><td class="p-3">une bouteille</td><td class="p-3">des bouteille<strong>s</strong></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <hr class="my-8">
+
+            <h3 class="text-2xl fr-red mb-6">Entraînement : Transformez au pluriel</h3>
+
+            <div class="space-y-8">
+                <!-- Exercise 2a -->
+                <div x-data="{ userAnswer: '', feedback: '', isCorrect: null, correctAnswers: ['pains'] }">
+                    <p class="text-lg mb-2">a. J'achète un pain. ➞ J'achète trois <input type="text" x-model="userAnswer" class="border-b-2 border-gray-300 focus:border-fr-blue outline-none w-24 text-lg" @keydown.enter="isCorrect = correctAnswers.includes(userAnswer.trim().toLowerCase()); feedback = isCorrect ? 'Correct !' : 'Incorrect.'"></p>
+                    <button @click="isCorrect = correctAnswers.includes(userAnswer.trim().toLowerCase()); feedback = isCorrect ? 'Correct !' : 'Incorrect.'" class="btn btn-secondary text-sm py-1 px-3">Vérifier</button>
+                    <span x-show="feedback" x-text="feedback" :class="{ 'text-green-600': isCorrect, 'text-red-600': !isCorrect }" class="ml-4 font-bold"></span>
+                </div>
+
+                <!-- Exercise 2b -->
+                <div x-data="{ userAnswer: '', feedback: '', isCorrect: null, correctAnswers: ['formules'] }">
+                    <p class="text-lg mb-2">b. Nous proposons une formule. ➞ Nous proposons des <input type="text" x-model="userAnswer" class="border-b-2 border-gray-300 focus:border-fr-blue outline-none w-24 text-lg" @keydown.enter="isCorrect = correctAnswers.includes(userAnswer.trim().toLowerCase()); feedback = isCorrect ? 'Correct !' : 'Incorrect.'"></p>
+                    <button @click="isCorrect = correctAnswers.includes(userAnswer.trim().toLowerCase()); feedback = isCorrect ? 'Correct !' : 'Incorrect.'" class="btn btn-secondary text-sm py-1 px-3">Vérifier</button>
+                    <span x-show="feedback" x-text="feedback" :class="{ 'text-green-600': isCorrect, 'text-red-600': !isCorrect }" class="ml-4 font-bold"></span>
+                </div>
+
+                <!-- Exercise 2c -->
+                <div x-data="{ userAnswer: '', feedback: '', isCorrect: null, correctAnswers: ['bouteilles'] }">
+                    <p class="text-lg mb-2">c. Je voudrais une bouteille d'huile d'olive. ➞ Je voudrais deux <input type="text" x-model="userAnswer" class="border-b-2 border-gray-300 focus:border-fr-blue outline-none w-24 text-lg" @keydown.enter="isCorrect = correctAnswers.includes(userAnswer.trim().toLowerCase()); feedback = isCorrect ? 'Correct !' : 'Incorrect.'"></p>
+                    <button @click="isCorrect = correctAnswers.includes(userAnswer.trim().toLowerCase()); feedback = isCorrect ? 'Correct !' : 'Incorrect.'" class="btn btn-secondary text-sm py-1 px-3">Vérifier</button>
+                    <span x-show="feedback" x-text="feedback" :class="{ 'text-green-600': isCorrect, 'text-red-600': !isCorrect }" class="ml-4 font-bold"></span>
+                </div>
+            </div>
+
+            <hr class="my-8">
+
+            <div class="mt-8 bg-red-50 p-6 rounded-lg border-l-4 border-fr-red">
+                <h3 class="text-2xl fr-red mb-3">Production Écrite ➞ DELF</h3>
+                <p class="text-lg mb-4"><strong>Instruction :</strong> Vous organisez un pique-nique. Écrivez un mail à vos ami(e)s pour dire qui achète quoi. (30 à 40 mots)</p>
+                <p class="text-md italic mb-4"><strong>Exemple :</strong> "Bonjour ! Pour le pique-nique, j'achète un poulet."</p>
+                <div class="bg-white p-4 rounded-md text-center">
+                    <p class="text-lg font-semibold fr-blue">Réalisez cet exercice sur votre page personnelle dans notre <a href="https://docs.google.com/document/d/1q-I4ylxtMmAgEL8RHP90Ki2s70t03FEqwbXL9mn6LMU/edit?usp=sharing" target="_blank" class="underline hover:text-fr-red">Google Doc</a>. Votre professeur le révisera en temps réel.</p>
+                </div>
+            </div>
+        </section>
+        <!-- END: NEW GRAMMAR SECTION -->
+
+        <!-- START: NEW CAHIER SECTION -->
+        <section id="cahier-activite" class="activity-card">
+            <h2 class="text-3xl fr-blue mb-4">Cahier d'activités</h2>
+            <p class="text-lg mb-6">Écoutez l'audio et complétez les exercices correspondants dans votre cahier.</p>
+            
+            <img src="./images/cahier/page-033.png" alt="Page 33 du cahier d'activités" class="w-full max-w-2xl mx-auto rounded-lg shadow-lg mb-6">
+            
+            <div class="text-center my-8">
+                 <h3 class="text-2xl fr-red mb-3">Écoute : Piste 28</h3>
+                 <audio controls class="w-full max-w-md mx-auto">
+                     <source src="./audio/cahier/piste_028.mp3" type="audio/mpeg">
+                     Your browser does not support the audio element.
+                 </audio>
+            </div>
+        </section>
+        <!-- END: NEW CAHIER SECTION -->
+
+        <!-- START: NEW WAYGROUND SECTION -->
+        <section id="wayground-quiz" class="activity-card text-center">
+            <h2 class="text-3xl fr-blue mb-4">Jeu de Révision</h2>
+            <p class="text-lg mb-6">C'est l'heure de jouer ! Cliquez sur le bouton pour commencer notre quiz interactif et tester vos connaissances.</p>
+            <a href="https://wayground.com/admin/quiz/68f5535dc6f43c0142a0b1e0" target="_blank" class="btn btn-primary text-xl">
+                Lancer le jeu !
+            </a>
+        </section>
+        <!-- END: NEW WAYGROUND SECTION -->
 
         <!-- Final Vocabulary List -->
         <section id="vocabulaire-final" class="activity-card border-l-4 border-fr-red">
@@ -335,13 +452,31 @@
     <!-- Footer -->
     <footer class="bg-gray-800 text-white p-4 mt-8">
         <div class="container mx-auto text-center">
-            <p>&copy; 2025 - Tu Profe de Francés</p>
+            <p>&copy; 2025 - David Mancillas</p>
         </div>
     </footer>
     
     <script>
-        // Alpine.js handles interactivity directly in the HTML (x-data, @click, x-show, etc.)
-        // No additional JavaScript is needed for the carousels and toggles to work.
+        document.addEventListener('alpine:init', () => {
+             // Alpine.js data for carousels
+            Alpine.data('carousel', (initialSlide = 1, totalSlides) => ({
+                currentSlide: initialSlide,
+                totalSlides: totalSlides,
+                next() {
+                    this.currentSlide = (this.currentSlide % this.totalSlides) + 1;
+                },
+                prev() {
+                    this.currentSlide = (this.currentSlide - 2 + this.totalSlides) % this.totalSlides + 1;
+                },
+                init() {
+                    // This makes the first slide visible on load
+                    this.$el.querySelectorAll('.carousel-slide')[this.currentSlide - 1].style.display = 'block';
+                }
+            }));
+        })
     </script>
 </body>
 </html>
+
+ok, el problema que tengo es que los carruseles no funcionan. Ayúdame a corregirlos.
+
